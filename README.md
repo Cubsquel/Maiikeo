@@ -3,7 +3,7 @@
 
 <body>
   <h3><i>$${\color{#FB94C3}(´；Д；`)}$$</i></h3>
-  ![](https://komarev.com/ghpvc/?username=Maiikeo&color=ff69b4)
 <body>
+
 
 ![hippo gif](https://artwork.neocities.org/photos/junk/tumblr_2fc799efcb810546b7c5867476c0bf6b_05e7b0d9_100.gif)
